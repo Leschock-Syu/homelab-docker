@@ -3,6 +3,8 @@ version: '3.8'
 networks:
   homelab_net:
     external: true
+include:
+- monitoring/docker-compose.yml  # чтобы запускать оба файла за одну команду, удобно
 
 services:
   nginx-proxy:
@@ -12,14 +14,14 @@ services:
     ports:
       - "80:80"       
       - "443:443"    
-      - "81:81"       # Временный порт админки самого Nginx (потом его тоже спрячем)
+      - "81:81"       # Временный порт админки самого Nginx, потом можно спрятать
     volumes:
       - ./nginx/data:/data
       - ./nginx/letsencrypt:/etc/letsencrypt
     networks:
       - homelab_net
 
- # локльный днс сервер, если у вас есть в роутере такая фича (то я завидую), то это можно закоментировать, хотя тут ведь еще блокировщик рекламы
+ # локальный днс сервер, если у вас есть в роутере такая фича (то я завидую), то это можно закоментировать, хотя тут ведь еще блокировщик рекламы
   adguardhome:
     image: adguard/adguardhome:latest
     container_name: adguardhome
@@ -112,3 +114,4 @@ services:
       restart: unless-stopped
       networks:
         - homelab_net
+        
