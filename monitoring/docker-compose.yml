@@ -63,7 +63,8 @@ services:
     devices:
       - /dev/kmsg
     networks:
-      - homelab_net 
+      - homelab_net
+      
   # --- Блок доступности контейнеров и отправка уведомлений ---      
   uptime-kuma:
     image: louislam/uptime-kuma:2
