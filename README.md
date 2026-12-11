@@ -67,6 +67,7 @@ docker network create homelab_net
    nano .env
    ```
 Теперь, благодаря include можно запустить одной командой один файл docker-compose.yml в корне проекта
+
 3. **Запустить всё (теперь можно без sudo):**
    ```bash
    docker compose up -d
