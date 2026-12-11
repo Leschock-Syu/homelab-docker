@@ -66,12 +66,11 @@ docker network create homelab_net
    cp .env.example .env
    nano .env
    ```
+Теперь, благодаря include можно запустить одной командой один файл docker-compose.yml в корне проекта
 3. **Запустить всё (теперь можно без sudo):**
    ```bash
    docker compose up -d
-   cd monitoring && docker compose up -d && cd ..
    ```
-
 ---
 
 ## 🔧 Шпаргалка по управлению
@@ -114,5 +113,5 @@ docker stats
 **Для систем без веба (например, Samba):**
 - **Тип монитора:** TCP Port
 - **Имя:** Samba
-- **Имя хоста:** `192.168.0.129` (ваш локальный IP)
+- **Имя хоста:** `<IP_СЕРВЕРА>` (ваш локальный IP)
 - **Порт:** `445`
