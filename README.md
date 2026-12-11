@@ -40,7 +40,7 @@ The entire lab operates behind a single entry point (**Nginx Proxy Manager**) an
 
 ## 🚀 Deployment From Scratch
 
-> **Tip:** You can automate the entire server setup and deployment using my companion Ansible playbook: [homelab-ansible-deploy](https://github.com/Leschock-Syu/homelab-docker).
+> **Tip:** You can automate the entire server setup and deployment using my companion Ansible playbook(temporarily private): [homelab-ansible-deploy]().
 
 ### Step 1. System Preparation (Important!)
 Before starting the containers, ensure port `53` is free so AdGuard Home can act as your local DNS server, and add your user to the `docker` group to avoid running Compose with `sudo` (which would create volumes under `/root`).
@@ -66,7 +66,7 @@ docker network create homelab_net
 ### Step 3. Launch the Stack
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Leschock-Syu/homelab-docker
    cd homelab-docker
    ```
 2. **Configure environment variables:**
