@@ -1,0 +1,19 @@
+---
+name: Docker-CI # Он почти такой же как в homelab-ansible-deploy
+"on":
+  push:
+    branches: ["main"]
+    paths-ignore:
+      - "**.md" # игнорить обновление README.md, зачем ради этого запускать пайплайн?
+  pull_request:
+    branches: ["main"]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Checkout repository
+       uses: actions/checkout@v6
+     - name: .env.example -> .env
+       run: cp .env.example .env # чтобы команда docker compose config --quiet не начала ныть что файла .env нет, разумеется данных там не будет
+     - name: Docker check
+       run: docker compose config --quiet
