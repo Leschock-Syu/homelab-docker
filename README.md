@@ -1,5 +1,7 @@
 # 🏠 My Homelab Docker Setup
 
+[![Docker-CI](https://github.com/Leschock-Syu/homelab-docker/actions/workflows/lint.yml/badge.svg)](https://github.com/Leschock-Syu/homelab-docker/actions/workflows/lint.yml)
+
 [🇷🇺 Русская версия](README.ru.md)
 
 My self-hosted homelab infrastructure built with Docker Compose. It includes reverse proxy routing, torrent downloading, obfuscated VPN, network file storage, local ad-blocking DNS, and a full monitoring stack.

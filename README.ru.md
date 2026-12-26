@@ -1,5 +1,7 @@
 # 🏠 My Homelab Docker Setup
 
+[![Docker-CI](https://github.com/Leschock-Syu/homelab-docker/actions/workflows/lint.yml/badge.svg)](https://github.com/Leschock-Syu/homelab-docker/actions/workflows/lint.yml)
+
 Моя домашняя лаборатория. Проект для себя, где настроены маршрутизация, скачивание, VPN, сетевое хранилище, локальный DNS без рекламы и полноценный стек мониторинга.
 
 ---
